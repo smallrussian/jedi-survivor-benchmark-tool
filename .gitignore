@@ -1,0 +1,5 @@
+results/
+config.json
+comparison.html
+PresentMon*.exe
+__pycache__/
